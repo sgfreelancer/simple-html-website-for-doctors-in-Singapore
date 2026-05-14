@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Singapore Medical Clinic</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fb;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #023e8a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #03045e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    button {
+      background: #0096c7;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0077b6;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Singapore Medical Clinic</h1>
+  <p>Your Health, Our Priority</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#doctors">Doctors</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>We provide high-quality healthcare services in Singapore with experienced doctors and modern facilities.</p>
+  </div>
+</div>
+
+<div class="container" id="services">
+  <div class="card">
+    <h2>Our Services</h2>
+    <ul>
+      <li>General Consultation</li>
+      <li>Health Screening</li>
+      <li>Pediatrics</li>
+      <li>Vaccination</li>
+    </ul>
+  </div>
+</div>
+
+<div class="container" id="doctors">
+  <div class="card">
+    <h2>Our Doctors</h2>
+    <p>Dr. Tan Wei Ming - General Physician</p>
+    <p>Dr. Lim Mei Lin - Pediatrician</p>
+  </div>
+</div>
+
+<div class="container" id="contact">
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p>Email: info@sgclinic.com</p>
+    <p>Phone: +65 1234 5678</p>
+    <button onclick="bookAppointment()">Book Appointment</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Singapore Medical Clinic</p>
+</footer>
+
+<script>
+  function bookAppointment() {
+    alert("Appointment booking feature coming soon!");
+  }
+</script>
+
+</body>
+</html>
